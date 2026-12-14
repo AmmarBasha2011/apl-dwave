@@ -1,0 +1,20 @@
+{
+  "name": "dwave",
+  "package": "dwave-optimization",
+  "version": "1.0.0",
+  "title": "مكتبة dwave للغة APL",
+  "description": "مكتبة dwave للغة APL. كلمات عربية للغة APL تلف حزمة dwave.",
+  "entry": "dwave_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dwave-optimization"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dwave"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dwave"
+}
